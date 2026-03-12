@@ -1,1 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MissYou 思念 - 您的私人数字追思空间</title>
+    <meta name="description" content="MissYou思念是一款专注于提供庄重、温暖的数字纪念空间的移动端应用。用户可以在此建立亲人的专属灵位，通过敬献香火、点燃心香、留言寄托哀思。">
+    <style>
+        :root {
+            --bg-color: #0a0505;
+            --primary-gold: #D4AF37;
+            --secondary-gold: #B8860B;
+            --text-main: #E8E8E8;
+            --text-muted: #9A9A9A;
+        }
 
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at center, #2a1410 0%, #0a0505 100%);
+            color: var(--text-main);
+            font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", serif;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            padding: 2rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            color: var(--primary-gold);
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 4rem 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            letter-spacing: 4px;
+            background: linear-gradient(to bottom, #FFE9C4, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 3rem;
+            letter-spacing: 2px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            width: 100%;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: rgba(42, 37, 32, 0.3);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 2rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            background: rgba(42, 37, 32, 0.5);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.2rem;
+            color: var(--primary-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .app-info {
+            margin-top: 4rem;
+            padding: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: left;
+            width: 100%;
+        }
+
+        .app-info h3 {
+            color: var(--secondary-gold);
+            margin-bottom: 1rem;
+        }
+
+        .footer {
+            padding: 2rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .subtitle { font-size: 1rem; }
+            .features { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">思念 MissYou</div>
+        <div style="color: var(--text-muted); font-size: 0.9rem;">数字追思礼仪平台</div>
+    </header>
+
+    <main class="main-content">
+        <h1>点燃心香 寄托思念</h1>
+        <p class="subtitle">为逝去的至亲，在云端建立一个永远温暖的专属追思空间</p>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🕯️</div>
+                <div class="feature-title">专属灵位建立</div>
+                <div class="feature-desc">上传亲人相片，记录生卒年月，提供私密、庄重的在线数字纪念堂。</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📜</div>
+                <div class="feature-title">数字追思仪式</div>
+                <div class="feature-desc">支持"焚一封思念"、"对你说句话"等传统与现代结合的情感表达方式。</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <div class="feature-title">跨越时空陪伴</div>
+                <div class="feature-desc">无论身在何处，随时随地开启APP，在安静的光影中重温昔日美好。</div>
+            </div>
+        </div>
+
+        <div class="app-info">
+            <h3>应用信息 (供审核参考)</h3>
+            <p><strong>应用名称：</strong> 思念 MissYou</p>
+            <p><strong>应用类型：</strong> 生活/工具 - 纪念日/追思</p>
+            <p><strong>平台支持：</strong> iOS</p>
+            <p><strong>产品理念：</strong> 以最克制、庄重的美学设计，还原传统祠堂的真实情感氛围，通过深色木质纹理、青花瓷香炉、长明烛火等元素，为用户提供一个充满情感厚度的数字祭奠空间。</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 MissYou 思念 App 版权所有. 致力于提供有温度的数字追思服务。</p>
+    </footer>
+</body>
+</html>
